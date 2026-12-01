@@ -190,7 +190,7 @@ def info_lines(s):
         kv("Position", "Master's Student in Particle Physics"),
         kv("IDE", "VS Code, Sublime Text"),
         [],
-        kv("Languages.Programming", "Python, C/C++, Fortran, JavaScript"),
+        kv("Languages.Programming", "Python, C/C++, Fortran, JS"),
         kv("Languages.Real", "Chinese, Arabic, English"),
         kv("Hobbies", "Tennis, Studying"),
         [],
